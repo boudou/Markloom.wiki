@@ -29,6 +29,8 @@ If you had documents open last time, Markloom offers to reopen them.
 
 **Rich text** lets you edit visually, like a word processor. Switch with `Ctrl+Shift+M`. Markloom only rewrites the parts you touch, so the rest of your file stays exactly as it was and version-control diffs stay small.
 
+Code blocks in the preview are syntax-highlighted. Hover over one (or Tab to it) and click **Copy** to put its code on the clipboard.
+
 Both editors share one toolbar for formatting (bold, italic, headings, lists, quotes, code, links, tables) and the same shortcuts.
 
 ## Mermaid diagrams
