@@ -1,0 +1,105 @@
+# What's supported
+
+What Markloom understands, where it shows up, and what is not there yet. ✅ supported · ➖ partly · ❌ not yet.
+
+## Markdown syntax
+
+Markloom follows [CommonMark](https://commonmark.org/) plus the GitHub extensions most people use.
+
+| Syntax | Example | Preview | Rich text | Exports |
+| --- | --- | :---: | :---: | :---: |
+| Headings | `# Title` … `###### Small` | ✅ | ✅ | ✅ |
+| Bold, italic, strikethrough | `**bold**`, `*italic*`, `~~gone~~` | ✅ | ✅ | ✅ |
+| Inline code and code blocks | `` `code` ``, ```` ```js ```` | ✅ | ✅ | ✅ |
+| Links and images | `[text](url)`, `![alt](assets/pic.png)` | ✅ | ✅ | ✅ |
+| Bare URLs become links | `https://example.com` | ✅ | ✅ | ✅ |
+| Lists, nested lists | `- item`, `1. item` | ✅ | ✅ | ✅ |
+| Task lists | `- [ ] todo`, `- [x] done` | ✅ | ✅ (click to tick) | ✅ |
+| Quotes | `> quoted` | ✅ | ✅ | ✅ |
+| Callouts | `> [!NOTE]`, `[!TIP]`, `[!IMPORTANT]`, `[!WARNING]`, `[!CAUTION]` | ✅ | ➖ shown as a quote | ✅ |
+| Tables, with column alignment | `\| a \| b \|` / `\|:--\|--:\|` | ✅ | ✅ | ✅ |
+| Horizontal rule | `---` | ✅ | ✅ | ✅ |
+| Hard line break | two spaces or `\` at the end of a line | ✅ | ✅ | ✅ |
+| Smart quotes and dashes | `"quotes"`, `--` | ✅ | ❌ | ✅ |
+| Raw HTML | `<kbd>Ctrl</kbd>`, `<details>` | ✅ sanitized | ➖ shown as source | ➖ Word keeps the text only |
+| Heading links | `[see setup](#setup)` | ✅ | ✅ | ✅ HTML, PDF |
+| Footnotes | `[^1]` | ❌ [#4](https://github.com/boudou/Markloom/issues/4) | ✅ | ❌ |
+| Math | `$x^2$`, `$$…$$` | ❌ [#2](https://github.com/boudou/Markloom/issues/2) (works inside diagrams) | ❌ | ❌ |
+| Front matter | `---` YAML block at the top | ❌ [#3](https://github.com/boudou/Markloom/issues/3) | ❌ | ❌ |
+| Wikilinks | `[[Other note]]` | ❌ [#14](https://github.com/boudou/Markloom/issues/14) | ❌ | ❌ |
+| Emoji shortcodes | `:smile:` | ❌ [#12](https://github.com/boudou/Markloom/issues/12) | ❌ | ❌ |
+
+**Raw HTML is sanitized.** Formatting tags work, but scripts, event handlers, `<style>`, `<form>` and `javascript:` links are removed, so opening a document from someone else can't run code. Tags Markloom doesn't recognise, such as `<path>` written as a placeholder, are shown as text instead of disappearing.
+
+**Callouts** follow GitHub's rule: the marker must be alone on the quote's first line.
+
+```markdown
+> [!WARNING]
+> Back up the folder before you run this.
+```
+
+## Diagrams
+
+Any diagram [Mermaid](https://mermaid.js.org/) 11 can draw, in a ```` ```mermaid ```` block: flowcharts, sequence, class, state, ER, Gantt, pie, mind maps, timelines, journeys, quadrant charts, Git graphs, C4, architecture and more.
+
+- The **Insert → Diagram** menu has starter templates for flowchart, sequence, class, state, ER, Gantt, pie and mind map.
+- Syntax errors show as "Line N: …" with the line number in **your document**, in both editors and before every export.
+- Math in labels works with KaTeX: `A["$$x^2$$"]`.
+- Diagrams render in Mermaid's strict security mode, so clickable links and scripts inside diagrams are switched off.
+- Every export includes diagrams: as vector graphics in HTML and PDF, and as pictures in Word.
+
+## Code highlighting
+
+Code blocks are coloured for these languages (aliases in brackets):
+
+JavaScript (`js`), TypeScript (`ts`), Python (`py`), Java, C#, C++, C, Go, Rust (`rs`), Ruby (`rb`), PHP, Swift, Kotlin (`kt`), Scala, SQL, Bash (`sh`), Shell, PowerShell (`ps1`), JSON, XML and HTML, YAML (`yml`), Markdown (`md`), CSS, SCSS, Less, Dockerfile (`docker`), Nginx, GraphQL (`gql`).
+
+Other languages are shown as plain monospaced text, still with their language label and the **Copy** button. In Word exports, code is monospaced without colours.
+
+## Files
+
+| | Supported |
+| --- | --- |
+| Open | `.md`, `.markdown`, `.mdx`, `.mmd` (Mermaid), `.txt` |
+| Double-click to open (desktop app) | `.md`, `.markdown`, `.mdx` |
+| Save | Markdown (`.md`, `.markdown`, `.mdx`), with Unix (LF) line endings |
+| Images | Dropped or pasted images are saved to `assets/` beside the document; relative image paths are shown in the preview and embedded in exports |
+
+`.mdx` files open as Markdown; JSX components are not rendered.
+
+## Exports
+
+| | Word (.docx) | PDF | HTML | Markdown |
+| --- | :---: | :---: | :---: | :---: |
+| Text formatting, headings, lists, tables | ✅ | ✅ | ✅ | ✅ |
+| Task lists | ✅ ☐ / ☑ | ✅ | ✅ | ✅ |
+| Callouts | ✅ coloured title and border | ✅ | ✅ | ✅ (unchanged source) |
+| Diagrams | ✅ picture | ✅ vector | ✅ vector | ✅ embedded |
+| Images | ✅ embedded | ✅ | ✅ embedded | ✅ embedded |
+| Code colours | ❌ monospaced only | ✅ | ✅ | n/a |
+| A single self-contained file | ✅ | ✅ | ✅ fonts, images, diagrams built in | ✅ no `assets/` folder needed |
+
+PDF: the desktop app saves the PDF directly; in the browser, Markloom opens the print dialog, where you choose **Save as PDF**.
+
+## Where it runs
+
+| | Status |
+| --- | --- |
+| Windows 10 and 11 (x64) | ✅ installer or portable `.exe` |
+| macOS on Apple silicon | ✅ `.dmg` |
+| macOS on Intel | ❌ no build yet; run the web version |
+| Linux (x64) | ✅ AppImage |
+| Chrome, Edge, Brave, Opera (web version) | ✅ everything |
+| Firefox, Safari (web version) | ➖ you can write and export, but not open or save files |
+
+Installers are not code-signed yet. See [Installation](Installation) for the first-run steps.
+
+## Editing
+
+- **Two editors**, switchable at any time with `Ctrl+Shift+M`: Markdown with a live preview, and rich text. Rich text only rewrites the parts you change.
+- **Find and replace** in both editors, with match case, whole word and regular expressions.
+- **Spell check** uses your system's dictionaries.
+- **Version history**: snapshots you save, the latest 50 per file.
+- The interface is in English.
+
+Missing something? [Request a feature](https://github.com/boudou/Markloom/issues/new?template=feature_request.md).

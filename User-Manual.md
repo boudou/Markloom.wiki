@@ -3,13 +3,14 @@
 1. [Getting started](#getting-started)
 2. [The two editors](#the-two-editors)
 3. [Mermaid diagrams](#mermaid-diagrams)
-4. [Images](#images)
-5. [Working with files and tabs](#working-with-files-and-tabs)
-6. [Finding and navigating](#finding-and-navigating)
-7. [Exporting](#exporting)
-8. [Version history and recovery](#version-history-and-recovery)
-9. [Privacy](#privacy)
-10. [Troubleshooting](#troubleshooting)
+4. [Callouts](#callouts)
+5. [Images](#images)
+6. [Working with files and tabs](#working-with-files-and-tabs)
+7. [Finding and navigating](#finding-and-navigating)
+8. [Exporting](#exporting)
+9. [Version history and recovery](#version-history-and-recovery)
+10. [Privacy](#privacy)
+11. [Troubleshooting](#troubleshooting)
 
 See also: [Installation](Installation) and [Keyboard Shortcuts](Keyboard-Shortcuts).
 
@@ -45,6 +46,17 @@ flowchart LR
 ````
 
 The diagram renders as you type. If the syntax is wrong, the error names the line in your document ("Line 4: …") so you can fix it straight away. Diagrams are included in every export.
+
+## Callouts
+
+Start a quote with `[!NOTE]`, `[!TIP]`, `[!IMPORTANT]`, `[!WARNING]` or `[!CAUTION]` on its own line to turn it into a coloured box with a title, the same way GitHub shows them:
+
+```markdown
+> [!TIP]
+> Press Ctrl+Shift+P to find any command.
+```
+
+Callouts show in the preview and in Word, PDF and HTML exports. The rich-text editor shows them as ordinary quotes, and keeps the marker.
 
 ## Images
 
