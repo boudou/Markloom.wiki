@@ -100,6 +100,8 @@ Installers are not code-signed yet. See [Installation](Installation) for the fir
 - **Find and replace** in both editors, with match case, whole word and regular expressions.
 - **Spell check** uses your system's dictionaries.
 - **Version history**: snapshots you save, the latest 50 per file.
+- **Counts**: words, characters, reading and speaking time for the document, and for the current selection in either editor.
+- **Word goals** per document, with progress in the status bar.
 - The interface is in English.
 
 Missing something? [Request a feature](https://github.com/boudou/Markloom/issues/new?template=feature_request.md).

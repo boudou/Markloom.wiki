@@ -77,7 +77,8 @@ If the document hasn't been saved yet, there is no folder to put the image in, s
 - **Find** (`Ctrl+F`) and **Replace** (`Ctrl+H`) work in both editors. Your search term stays when you switch editors.
 - **Outline** (`Ctrl+Shift+L`) lists the headings of the document; click one to jump to it.
 - **Command palette** (`Ctrl+Shift+P`) lists every command and your recent files. Type to filter.
-- **Word count** is shown in the status bar.
+- **Word count** is shown in the status bar, with reading time once a document passes about a page (200 words). Select some text to see its own word and character count there instead.
+- **Word goal**: click the word count to open *Document statistics*, enter a **Word goal for this document** and press *Set goal*. The status bar then shows your progress (for example *340 / 1,000 words*) and turns green when you reach it. Goals are remembered per document; for a new document, save it first so the goal stays with the file.
 
 ## Exporting
 
