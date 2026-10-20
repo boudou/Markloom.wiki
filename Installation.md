@@ -6,7 +6,7 @@ The easiest way to use Markloom is to download it from the [latest release](http
 
 | System | File |
 | --- | --- |
-| Windows | `Markloom Setup <version>.exe` (installer) or `Markloom <version>.exe` (portable, no install) |
+| Windows | `Markloom-Setup-<version>.exe` (installer) or `Markloom-<version>.exe` (portable, no install) |
 | macOS (Apple silicon) | `Markloom-<version>-arm64.dmg` |
 | Linux | `Markloom-<version>.AppImage` |
 
