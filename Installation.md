@@ -20,7 +20,7 @@ Once installed, double-clicking a `.md` file can open it in Markloom.
 
 ## Run from source
 
-Requires [Node.js](https://nodejs.org/) 18+ (20 recommended) and [Git](https://git-scm.com/).
+Requires [Node.js](https://nodejs.org/) 22.12+ and [Git](https://git-scm.com/).
 
 ```bash
 git clone https://github.com/boudou/Markloom.git
