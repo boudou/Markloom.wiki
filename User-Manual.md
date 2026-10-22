@@ -36,6 +36,12 @@ Code blocks in the preview are syntax-highlighted. Hover over one (or Tab to it)
 
 Both editors share one toolbar for formatting (bold, italic, headings, lists, quotes, code, links, tables) and the same shortcuts.
 
+**Page width.** The button next to *Markdown / Rich text* switches the page between **Readable** (about 72 characters per line, the default), **Wide** and **Full** (the whole pane). The command palette has the same three choices (*Page width: …*). It applies to Rich text and the preview, and Markloom remembers it.
+
+**HTML in your document.** Raw HTML (an `<img>`, a `<br>`, links, `<kbd>`, `<details>`) shows formatted in Rich text, the same as in the preview. A tag that only opens or closes a section, such as `<div align="center">` … `</div>`, appears as a small marker, and the blocks between them are aligned as it says. Click an HTML block (or select it and press Enter) to edit its source; Escape returns to the formatted view. Scripts and event handlers are never run.
+
+Rich text keeps link reference definitions (`[docs]: https://…`) and footnote definitions as they are, even though it doesn't show them.
+
 ## Mermaid diagrams
 
 Add a diagram with a fenced `mermaid` block:

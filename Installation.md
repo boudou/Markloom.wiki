@@ -6,6 +6,8 @@ Open **[boudou.github.io/Markloom](https://boudou.github.io/Markloom/)**. There 
 
 Use Chrome, Edge or another Chromium-based browser to open and save files and folders (see the note under [Run in the browser](#run-in-the-browser)). The status bar links to the desktop download, the user manual and the source.
 
+**Install it as an app:** in Chrome or Edge, click the install icon in the address bar. Markloom then gets its own window and a taskbar or Start menu entry, opens offline after your first visit, and appears under **Open with** for `.md`, `.markdown` and `.mdx` files. A file opened this way saves back to the same file.
+
 ## Download the desktop app
 
 Download it from the [latest release](https://github.com/boudou/Markloom/releases/latest):
