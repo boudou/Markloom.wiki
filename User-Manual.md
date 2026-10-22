@@ -16,13 +16,15 @@ See also: [Installation](Installation) and [Keyboard Shortcuts](Keyboard-Shortcu
 
 ## Getting started
 
-Markloom opens with a blank document. From here you can:
+Markloom runs in your browser at [boudou.github.io/Markloom](https://boudou.github.io/Markloom/) or as a desktop app (see [Installation](Installation)). It opens with a blank document. From here you can:
 
 - **Open a folder** (`Ctrl+Shift+O`) to browse your Markdown files in the sidebar.
 - **Open a single file** (`Ctrl+O`).
 - **Create a new document** or **start from a template**.
 
 If you had documents open last time, Markloom offers to reopen them.
+
+The status bar shows which version you are running and links to this manual and the source code. The web version also links to the desktop download.
 
 ## The two editors
 
@@ -66,7 +68,7 @@ If the document hasn't been saved yet, there is no folder to put the image in, s
 
 ## Working with files and tabs
 
-- Each open document has its own **tab**. Unsaved changes are marked on the tab, and Markloom asks before closing anything unsaved.
+- Each open document has its own **tab**. New documents are numbered (*Untitled*, *Untitled 2*, *Untitled 3*…) so you can tell them apart. Unsaved changes are marked on the tab, and Markloom asks before closing anything unsaved.
 - **Save** with `Ctrl+S`, **Save as** with `Ctrl+Shift+S`.
 - The **sidebar** shows the open folder as a tree. Toggle it with `Ctrl+\`.
 - **Recent files** are listed in the command palette.
@@ -74,6 +76,8 @@ If the document hasn't been saved yet, there is no folder to put the image in, s
 
 ## Finding and navigating
 
+- **Quick open** (`Ctrl+P`): with a folder open, type part of a file's name and press Enter to open it. Dot-folders and `node_modules` are skipped.
+- **Search in folder** (`Ctrl+Shift+F`) opens the **Search** view in the sidebar. It searches every Markdown and Mermaid file in the open folder and lists matching lines under each file, with **Match case**, **Whole word** and **Regular expression** toggles. Open documents are searched with their current text, unsaved changes included. Click a result to open the file at that line.
 - **Find** (`Ctrl+F`) and **Replace** (`Ctrl+H`) work in both editors. Your search term stays when you switch editors.
 - **Outline** (`Ctrl+Shift+L`) lists the headings of the document; click one to jump to it.
 - **Command palette** (`Ctrl+Shift+P`) lists every command and your recent files. Type to filter.
@@ -93,6 +97,10 @@ Press `Ctrl+E` to open the export dialog. Formats:
 
 Before exporting, Markloom checks for diagrams that won't render and images it can't find, and lists each problem with its line number so you can fix it before it ends up in the exported file.
 
+### Copy as rich text
+
+To paste a document formatted into an email, Google Docs, Confluence or Word, click **Copy as rich text** in the title bar (next to Export) or pick it from the command palette. If you have selected text, only the selection is copied; otherwise the whole document is. Headings, lists, tables, code and quotes keep their formatting, and diagrams are pasted as images. Apps that only take plain text get the Markdown.
+
 ## Version history and recovery
 
 Open **Version history** with `Ctrl+Shift+H`. Click **Save version** to take a snapshot of the document as it is now; Markloom keeps the latest 50 snapshots per file. Select a snapshot to preview it, then restore it.
@@ -107,6 +115,7 @@ Documents stay on your machine. Markloom does not upload them. Rendered Markdown
 
 | Problem | Fix |
 | --- | --- |
+| Windows says Smart App Control blocked Markloom | The desktop app isn't code-signed yet. Use the [web version](https://boudou.github.io/Markloom/), or see [Installation](Installation) |
 | Open or Save does nothing, or "Open folder" is missing | Your browser lacks the File System Access API (Firefox, Safari). Use Chrome, Edge or another Chromium-based browser, or the desktop app |
 | `Ctrl+N` / `Ctrl+W` close or open browser tabs | In the browser use `Alt+N` / `Alt+W` |
 | A diagram shows an error | Read the "Line N" message; the line number refers to your document |

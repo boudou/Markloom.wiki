@@ -11,6 +11,7 @@ In the browser, **New document** and **Close tab** use `Alt+N` and `Alt+W`, beca
 | New document | `Ctrl+N` (browser: `Alt+N`) |
 | Open file | `Ctrl+O` |
 | Open folder | `Ctrl+Shift+O` |
+| Quick open (a file in the open folder) | `Ctrl+P` |
 | Save | `Ctrl+S` |
 | Save as | `Ctrl+Shift+S` |
 | Close tab | `Ctrl+W` (browser: `Alt+W`) |
@@ -24,6 +25,7 @@ In the browser, **New document** and **Close tab** use `Alt+N` and `Alt+W`, beca
 | Redo | `Ctrl+Shift+Z` |
 | Find | `Ctrl+F` |
 | Find and replace | `Ctrl+H` |
+| Search in folder | `Ctrl+Shift+F` |
 
 ## Format
 
