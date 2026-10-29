@@ -16,6 +16,7 @@ In the browser, **New document** and **Close tab** use `Alt+N` and `Alt+W`, beca
 | Save as | `Ctrl+Shift+S` |
 | Close tab | `Ctrl+W` (browser: `Alt+W`) |
 | Export | `Ctrl+E` |
+| Settings | `Ctrl+,` |
 
 ## Edit
 
@@ -51,6 +52,7 @@ In the browser, **New document** and **Close tab** use `Alt+N` and `Alt+W`, beca
 | Command palette | `Ctrl+Shift+P` |
 | Switch Markdown / Rich text | `Ctrl+Shift+M` |
 | Show or hide outline | `Ctrl+Shift+L` |
+| Focus mode | `Ctrl+Shift+Enter` |
 | Version history | `Ctrl+Shift+H` |
 | Show or hide sidebar | `Ctrl+\` |
 | Keyboard shortcuts | `Ctrl+/` |

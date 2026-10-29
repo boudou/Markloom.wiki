@@ -2,15 +2,17 @@
 
 1. [Getting started](#getting-started)
 2. [The two editors](#the-two-editors)
-3. [Mermaid diagrams](#mermaid-diagrams)
-4. [Callouts](#callouts)
-5. [Images](#images)
-6. [Working with files and tabs](#working-with-files-and-tabs)
-7. [Finding and navigating](#finding-and-navigating)
-8. [Exporting](#exporting)
-9. [Version history and recovery](#version-history-and-recovery)
-10. [Privacy](#privacy)
-11. [Troubleshooting](#troubleshooting)
+3. [Dark mode, focus mode and settings](#dark-mode-focus-mode-and-settings)
+4. [Mermaid diagrams](#mermaid-diagrams)
+5. [Math, footnotes and front matter](#math-footnotes-and-front-matter)
+6. [Callouts](#callouts)
+7. [Images](#images)
+8. [Working with files and tabs](#working-with-files-and-tabs)
+9. [Finding and navigating](#finding-and-navigating)
+10. [Exporting](#exporting)
+11. [Version history and recovery](#version-history-and-recovery)
+12. [Privacy](#privacy)
+13. [Troubleshooting](#troubleshooting)
 
 See also: [Installation](Installation) and [Keyboard Shortcuts](Keyboard-Shortcuts).
 
@@ -42,6 +44,14 @@ Both editors share one toolbar for formatting (bold, italic, headings, lists, qu
 
 Rich text keeps link reference definitions (`[docs]: https://…`) and footnote definitions as they are, even though it doesn't show them.
 
+## Dark mode, focus mode and settings
+
+**Dark mode.** Markloom follows your system's light or dark setting. To choose yourself, open **Settings → Appearance** and pick **System**, **Light** or **Dark**, or run *Theme* from the command palette, which cycles through the three. Both editors, the preview, code, callouts, Mermaid diagrams and, in the desktop app, the window and its title bar follow the theme. Images show as you made them, and exports are always light, so a document looks the same wherever you send it.
+
+**Focus mode** (`Ctrl+Shift+Enter`) hides everything but the page. The line you're writing stays centred and other paragraphs dim. Press the shortcut again to leave.
+
+**Settings** (`Ctrl+,`) holds the appearance, editor preferences (such as smart typography and auto-save), how many versions to keep, and, in the desktop app, updates and window options. After an update, *What's new* shows the release notes once.
+
 ## Mermaid diagrams
 
 Add a diagram with a fenced `mermaid` block:
@@ -55,6 +65,16 @@ flowchart LR
 
 The diagram renders as you type. If the syntax is wrong, the error names the line in your document ("Line 4: …") so you can fix it straight away. Diagrams are included in every export.
 
+In dark mode, diagrams are drawn with a dark palette and redraw when you switch themes. If you colour a shape yourself (`style A fill:#a5d8ff`) and don't set a text colour, Markloom picks dark or white label text so it stays readable. Exports always use the light diagram.
+
+## Math, footnotes and front matter
+
+**Math.** Write `$E = mc^2$` inline or `$$…$$` on its own lines. Formulas are typeset with KaTeX in the preview and in rich text, where you click a formula to edit its TeX. They appear in PDF, HTML and image exports, and as pictures in Word. Prices such as `$5` stay text. Export warns about a formula with an error, with its line.
+
+**Footnotes.** Write `[^1]` in the text and `[^1]: The note.` anywhere in the document. The preview numbers them and links to the notes at the end, Word gets real footnotes, and rich text shows them styled in place.
+
+**Front matter.** A YAML block between `---` lines at the very top of a document shows as one collapsed block listing its keys. Click it to see the YAML. Rich text shows it read-only and saves it exactly as written; edit it in the Markdown editor. Exports leave it out.
+
 ## Callouts
 
 Start a quote with `[!NOTE]`, `[!TIP]`, `[!IMPORTANT]`, `[!WARNING]` or `[!CAUTION]` on its own line to turn it into a coloured box with a title, the same way GitHub shows them:
@@ -64,7 +84,7 @@ Start a quote with `[!NOTE]`, `[!TIP]`, `[!IMPORTANT]`, `[!WARNING]` or `[!CAUTI
 > Press Ctrl+Shift+P to find any command.
 ```
 
-Callouts show in the preview and in Word, PDF and HTML exports. The rich-text editor shows them as ordinary quotes, and keeps the marker.
+Callouts show as the same boxes in the preview, in rich text and in Word, PDF and HTML exports.
 
 ## Images
 
@@ -100,6 +120,9 @@ Press `Ctrl+E` to open the export dialog. Formats:
 | PDF | Desktop app saves a PDF directly; in the browser it opens the print dialog |
 | HTML | A single standalone page with diagrams and images embedded |
 | Markdown | Portable copy with images embedded |
+| Image (PNG) | The document page by page, as a print preview. Save the current page, every page as a .zip, or **Save as one image** for all pages in one tall PNG (scaled down if it would pass 32,767 pixels) |
+
+For PDF and Image, pick the page size (A4 or Letter) and orientation; Markloom remembers them. Exports are always light, even in dark mode, and leave out front matter.
 
 Before exporting, Markloom checks for diagrams that won't render and images it can't find, and lists each problem with its line number so you can fix it before it ends up in the exported file.
 

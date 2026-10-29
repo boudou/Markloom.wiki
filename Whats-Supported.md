@@ -16,16 +16,16 @@ Markloom follows [CommonMark](https://commonmark.org/) plus the GitHub extension
 | Lists, nested lists | `- item`, `1. item` | ✅ | ✅ | ✅ |
 | Task lists | `- [ ] todo`, `- [x] done` | ✅ | ✅ (click to tick) | ✅ |
 | Quotes | `> quoted` | ✅ | ✅ | ✅ |
-| Callouts | `> [!NOTE]`, `[!TIP]`, `[!IMPORTANT]`, `[!WARNING]`, `[!CAUTION]` | ✅ | ➖ shown as a quote | ✅ |
+| Callouts | `> [!NOTE]`, `[!TIP]`, `[!IMPORTANT]`, `[!WARNING]`, `[!CAUTION]` | ✅ | ✅ | ✅ |
 | Tables, with column alignment | `\| a \| b \|` / `\|:--\|--:\|` | ✅ | ✅ | ✅ |
 | Horizontal rule | `---` | ✅ | ✅ | ✅ |
 | Hard line break | two spaces or `\` at the end of a line | ✅ | ✅ | ✅ |
 | Smart quotes and dashes | `"quotes"`, `--` | ✅ | ❌ | ✅ |
-| Raw HTML | `<kbd>Ctrl</kbd>`, `<details>` | ✅ sanitized | ➖ shown as source | ➖ Word keeps the text only |
+| Raw HTML | `<kbd>Ctrl</kbd>`, `<details>` | ✅ sanitized | ✅ sanitized; click to edit the source | ➖ Word keeps the text only |
 | Heading links | `[see setup](#setup)` | ✅ | ✅ | ✅ HTML, PDF |
-| Footnotes | `[^1]` | ❌ [#4](https://github.com/boudou/Markloom/issues/4) | ✅ | ❌ |
-| Math | `$x^2$`, `$$…$$` | ❌ [#2](https://github.com/boudou/Markloom/issues/2) (works inside diagrams) | ❌ | ❌ |
-| Front matter | `---` YAML block at the top | ❌ [#3](https://github.com/boudou/Markloom/issues/3) | ❌ | ❌ |
+| Footnotes | `[^1]`, inline `^[…]` | ✅ | ✅ styled in place (`[^1]` only) | ✅ real footnotes in Word |
+| Math | `$x^2$`, `$$…$$` | ✅ KaTeX | ✅ typeset and editable | ✅ images in Word |
+| Front matter | `---` YAML block at the top | ✅ collapsed, lists its keys | ✅ read-only, saved byte for byte | ➖ left out |
 | Wikilinks | `[[Other note]]` | ❌ [#14](https://github.com/boudou/Markloom/issues/14) | ❌ | ❌ |
 | Emoji shortcodes | `:smile:` | ❌ [#12](https://github.com/boudou/Markloom/issues/12) | ❌ | ❌ |
 
@@ -47,6 +47,7 @@ Any diagram [Mermaid](https://mermaid.js.org/) 11 can draw, in a ```` ```mermaid
 - Math in labels works with KaTeX: `A["$$x^2$$"]`.
 - Diagrams render in Mermaid's strict security mode, so clickable links and scripts inside diagrams are switched off.
 - Every export includes diagrams: as vector graphics in HTML and PDF, and as pictures in Word.
+- In dark mode diagrams use a dark palette; a shape you colour yourself gets dark or white label text, whichever reads better. Exports use the light diagram.
 
 ## Code highlighting
 
@@ -69,17 +70,20 @@ Other languages are shown as plain monospaced text, still with their language la
 
 ## Exports
 
-| | Word (.docx) | PDF | HTML | Markdown |
-| --- | :---: | :---: | :---: | :---: |
-| Text formatting, headings, lists, tables | ✅ | ✅ | ✅ | ✅ |
-| Task lists | ✅ ☐ / ☑ | ✅ | ✅ | ✅ |
-| Callouts | ✅ coloured title and border | ✅ | ✅ | ✅ (unchanged source) |
-| Diagrams | ✅ picture | ✅ vector | ✅ vector | ✅ embedded |
-| Images | ✅ embedded | ✅ | ✅ embedded | ✅ embedded |
-| Code colours | ❌ monospaced only | ✅ | ✅ | n/a |
-| A single self-contained file | ✅ | ✅ | ✅ fonts, images, diagrams built in | ✅ no `assets/` folder needed |
+| | Word (.docx) | PDF | HTML | Markdown | Image (PNG) |
+| --- | :---: | :---: | :---: | :---: | :---: |
+| Text formatting, headings, lists, tables | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Task lists | ✅ ☐ / ☑ | ✅ | ✅ | ✅ | ✅ |
+| Callouts | ✅ coloured title and border | ✅ | ✅ | ✅ (unchanged source) | ✅ |
+| Diagrams | ✅ picture | ✅ vector | ✅ vector | ✅ embedded | ✅ |
+| Math | ✅ picture | ✅ | ✅ | ✅ (unchanged source) | ✅ |
+| Images | ✅ embedded | ✅ | ✅ embedded | ✅ embedded | ✅ |
+| Code colours | ❌ monospaced only | ✅ | ✅ | n/a | ✅ |
+| A single self-contained file | ✅ | ✅ | ✅ fonts, images, diagrams built in | ✅ no `assets/` folder needed | ✅ one page, a .zip of pages, or one long image |
 
-PDF: the desktop app saves the PDF directly; in the browser, Markloom opens the print dialog, where you choose **Save as PDF**.
+Exports always use the light theme, even when Markloom is in dark mode. Front matter is left out of every export except Markdown.
+
+PDF and Image use the page size (A4 or Letter) and orientation you pick, and the dialog previews the pages. PDF: the desktop app saves the PDF directly; in the browser, Markloom opens the print dialog, where you choose **Save as PDF**.
 
 ## Where it runs
 
@@ -100,6 +104,8 @@ Installers are not code-signed yet. See [Installation](Installation) for the fir
 
 - **Two editors**, switchable at any time with `Ctrl+Shift+M`: Markdown with a live preview, and rich text. Rich text only rewrites the parts you change.
 - **Find and replace** in both editors, with match case, whole word and regular expressions.
+- **Dark mode**: follows your system, or pick Light or Dark in Settings → Appearance. Diagrams get a dark palette; exports stay light.
+- **Focus mode** (`Ctrl+Shift+Enter`) hides everything but the page.
 - **Spell check** uses your system's dictionaries.
 - **Version history**: snapshots you save, the latest 50 per file.
 - **Counts**: words, characters, reading and speaking time for the document, and for the current selection in either editor.
