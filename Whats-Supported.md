@@ -40,10 +40,11 @@ Markloom follows [CommonMark](https://commonmark.org/) plus the GitHub extension
 
 ## Diagrams
 
-Any diagram [Mermaid](https://mermaid.js.org/) 11 can draw, in a ```` ```mermaid ```` block: flowcharts, sequence, class, state, ER, Gantt, pie, mind maps, timelines, journeys, quadrant charts, Git graphs, C4, architecture and more.
+Any diagram [Mermaid](https://mermaid.js.org/) 12 can draw, in a ```` ```mermaid ```` block: flowcharts, sequence, class, state, ER, Gantt, pie, mind maps, timelines, journeys, quadrant charts, Git graphs, C4, architecture and more.
 
 - The **Insert → Diagram** menu has starter templates for flowchart, sequence, class, state, ER, Gantt, pie and mind map.
 - Syntax errors show as "Line N: …" with the line number in **your document**, in both editors and before every export.
+- Diagrams keep Mermaid's classic look and curved edges. Mind maps, decision diamonds and wrapped labels in left-to-right flowcharts use Mermaid 12's style.
 - Math in labels works with KaTeX: `A["$$x^2$$"]`.
 - Diagrams render in Mermaid's strict security mode, so clickable links and scripts inside diagrams are switched off.
 - Every export includes diagrams: as vector graphics in HTML and PDF, and as pictures in Word.
@@ -51,7 +52,7 @@ Any diagram [Mermaid](https://mermaid.js.org/) 11 can draw, in a ```` ```mermaid
 
 ## Code highlighting
 
-Code blocks are coloured for these languages (aliases in brackets):
+Code blocks are coloured, in the preview and in Rich text, for these languages (aliases in brackets):
 
 JavaScript (`js`), TypeScript (`ts`), Python (`py`), Java, C#, C++, C, Go, Rust (`rs`), Ruby (`rb`), PHP, Swift, Kotlin (`kt`), Scala, SQL, Bash (`sh`), Shell, PowerShell (`ps1`), JSON, XML and HTML, YAML (`yml`), Markdown (`md`), CSS, SCSS, Less, Dockerfile (`docker`), Nginx, GraphQL (`gql`).
 

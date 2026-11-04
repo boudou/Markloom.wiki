@@ -34,7 +34,7 @@ The status bar shows which version you are running and links to this manual and 
 
 **Rich text** lets you edit visually, like a word processor. Switch with `Ctrl+Shift+M`. Markloom only rewrites the parts you touch, so the rest of your file stays exactly as it was and version-control diffs stay small.
 
-Code blocks in the preview are syntax-highlighted. Hover over one (or Tab to it) and click **Copy** to put its code on the clipboard.
+Code blocks are syntax-highlighted in the preview and in Rich text, and keep their colours as you type. In the preview, hover over one (or Tab to it) and click **Copy** to put its code on the clipboard.
 
 Both editors share one toolbar for formatting (bold, italic, headings, lists, quotes, code, links, tables) and the same shortcuts.
 
@@ -50,7 +50,7 @@ Rich text keeps link reference definitions (`[docs]: https://…`) and footnote 
 
 **Focus mode** (`Ctrl+Shift+Enter`) hides everything but the page. The line you're writing stays centred and other paragraphs dim. Press the shortcut again to leave.
 
-**Settings** (`Ctrl+,`) holds the appearance, editor preferences (such as smart typography and auto-save), how many versions to keep, and, in the desktop app, updates and window options. After an update, *What's new* shows the release notes once.
+**Settings** (`Ctrl+,`) holds the appearance, editor preferences (such as smart typography and auto-save), how many versions to keep, and, in the desktop app, updates and window options. A setting you change in one tab or window, such as the theme, applies to the others straight away. After an update, *What's new* shows the release notes once.
 
 ## Mermaid diagrams
 
@@ -104,7 +104,7 @@ If the document hasn't been saved yet, there is no folder to put the image in, s
 
 - **Quick open** (`Ctrl+P`): with a folder open, type part of a file's name and press Enter to open it. Dot-folders and `node_modules` are skipped.
 - **Search in folder** (`Ctrl+Shift+F`) opens the **Search** view in the sidebar. It searches every Markdown and Mermaid file in the open folder and lists matching lines under each file, with **Match case**, **Whole word** and **Regular expression** toggles. Open documents are searched with their current text, unsaved changes included. Click a result to open the file at that line.
-- **Find** (`Ctrl+F`) and **Replace** (`Ctrl+H`) work in both editors. Your search term stays when you switch editors.
+- **Find** (`Ctrl+F`) and **Replace** (`Ctrl+H`) work in both editors and in `.mmd` diagram files. Your search term stays when you switch editors.
 - **Outline** (`Ctrl+Shift+L`) lists the headings of the document; click one to jump to it.
 - **Command palette** (`Ctrl+Shift+P`) lists every command and your recent files. Type to filter.
 - **Word count** is shown in the status bar, with reading time once a document passes about a page (200 words). Select some text to see its own word and character count there instead.
