@@ -18,7 +18,7 @@ See also: [Installation](Installation) and [Keyboard Shortcuts](Keyboard-Shortcu
 
 ## Getting started
 
-Markloom runs in your browser at [boudou.github.io/Markloom](https://boudou.github.io/Markloom/) or as a desktop app (see [Installation](Installation)). It opens with a blank document. From here you can:
+Markloom runs in your browser at [boudou.github.io/Markloom](https://boudou.github.io/Markloom/app/) or as a desktop app (see [Installation](Installation)). It opens with a blank document. From here you can:
 
 - **Open a folder** (`Ctrl+Shift+O`) to browse your Markdown files in the sidebar.
 - **Open a single file** (`Ctrl+O`).
@@ -29,6 +29,8 @@ If you had documents open last time, Markloom offers to reopen them.
 The status bar shows which version you are running and links to this manual and the source code. The web version also links to the desktop download.
 
 ## The two editors
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/rich-text-dark.png"><img src="images/rich-text.png" alt="Rich text mode: a formatted document with a diagram and a checklist"></picture>
 
 **Markdown (split view)** shows your Markdown source on the left and a live preview on the right. The two scroll together, so the preview follows where you are typing. Drag the divider to change the split.
 
@@ -53,6 +55,8 @@ Rich text keeps link reference definitions (`[docs]: https://…`) and footnote 
 **Settings** (`Ctrl+,`) holds the appearance, editor preferences (such as smart typography and auto-save), how many versions to keep, and, in the desktop app, updates and window options. A setting you change in one tab or window, such as the theme, applies to the others straight away. After an update, *What's new* shows the release notes once.
 
 ## Mermaid diagrams
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/demo-dark.gif"><img src="images/demo.gif" alt="Typing a Mermaid flowchart: the preview draws it as the text goes in"></picture>
 
 Add a diagram with a fenced `mermaid` block:
 
@@ -102,6 +106,8 @@ If the document hasn't been saved yet, there is no folder to put the image in, s
 
 ## Finding and navigating
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/folder-search-dark.png"><img src="images/folder-search.png" alt="Searching a folder: results grouped by file and line in the sidebar"></picture>
+
 - **Quick open** (`Ctrl+P`): with a folder open, type part of a file's name and press Enter to open it. Dot-folders and `node_modules` are skipped.
 - **Search in folder** (`Ctrl+Shift+F`) opens the **Search** view in the sidebar. It searches every Markdown and Mermaid file in the open folder and lists matching lines under each file, with **Match case**, **Whole word** and **Regular expression** toggles. Open documents are searched with their current text, unsaved changes included. Click a result to open the file at that line.
 - **Find** (`Ctrl+F`) and **Replace** (`Ctrl+H`) work in both editors and in `.mmd` diagram files. Your search term stays when you switch editors.
@@ -111,6 +117,8 @@ If the document hasn't been saved yet, there is no folder to put the image in, s
 - **Word goal**: click the word count to open *Document statistics*, enter a **Word goal for this document** and press *Set goal*. The status bar then shows your progress (for example *340 / 1,000 words*) and turns green when you reach it. Goals are remembered per document; for a new document, save it first so the goal stays with the file.
 
 ## Exporting
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/export-dark.png"><img src="images/export.png" alt="The Export dialog with Word, PDF, Web page, Markdown and Image"></picture>
 
 Press `Ctrl+E` to open the export dialog. Formats:
 
@@ -144,7 +152,7 @@ Documents stay on your machine. Markloom does not upload them. Rendered Markdown
 
 | Problem | Fix |
 | --- | --- |
-| Windows says Smart App Control blocked Markloom | The desktop app isn't code-signed yet. Use the [web version](https://boudou.github.io/Markloom/), or see [Installation](Installation) |
+| Windows says Smart App Control blocked Markloom | The desktop app isn't code-signed yet. Use the [web version](https://boudou.github.io/Markloom/app/), or see [Installation](Installation) |
 | Open or Save does nothing, or "Open folder" is missing | Your browser lacks the File System Access API (Firefox, Safari). Use Chrome, Edge or another Chromium-based browser, or the desktop app |
 | `Ctrl+N` / `Ctrl+W` close or open browser tabs | In the browser use `Alt+N` / `Alt+W` |
 | A diagram shows an error | Read the "Line N" message; the line number refers to your document |

@@ -92,12 +92,12 @@ PDF and Image use the page size (A4 or Letter) and orientation you pick, and the
 | --- | --- |
 | Windows 10 and 11 (x64) | ✅ installer or portable `.exe` |
 | macOS on Apple silicon | ✅ `.dmg` |
-| macOS on Intel | ❌ no build yet; use the [web version](https://boudou.github.io/Markloom/) |
+| macOS on Intel | ❌ no build yet; use the [web version](https://boudou.github.io/Markloom/app/) |
 | Linux (x64) | ✅ AppImage |
 | Chrome, Edge, Brave, Opera (web version) | ✅ everything |
 | Firefox, Safari (web version) | ➖ you can write and export, but not open or save files |
 
-The web version is hosted at [boudou.github.io/Markloom](https://boudou.github.io/Markloom/) and updated with every release.
+The web version is hosted at [boudou.github.io/Markloom](https://boudou.github.io/Markloom/app/) and updated with every release.
 
 Installers are not code-signed yet. See [Installation](Installation) for the first-run steps.
 
