@@ -24,6 +24,7 @@ In the browser, **New document** and **Close tab** use `Alt+N` and `Alt+W`, beca
 | --- | --- |
 | Undo | `Ctrl+Z` |
 | Redo | `Ctrl+Shift+Z` |
+| Paste as plain text | `Ctrl+Shift+V` |
 | Find | `Ctrl+F` |
 | Find and replace | `Ctrl+H` |
 | Search in folder | `Ctrl+Shift+F` |

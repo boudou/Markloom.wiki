@@ -40,6 +40,10 @@ Code blocks are syntax-highlighted in the preview and in Rich text, and keep the
 
 Both editors share one toolbar for formatting (bold, italic, headings, lists, quotes, code, links, tables) and the same shortcuts.
 
+**Brackets and quotes.** Typing `(`, `[` or `{` adds its closer, and typing the closer steps over it. With text selected, the bracket goes around it. Backspace in an empty pair deletes both. Turn this off with **Close brackets as you type** in Settings. **Curly quotes as you type** (off by default) turns `"` and `'` into curly quotes as you type, except in code, math and link addresses; Backspace straight after one makes it straight again.
+
+**Pasting from the web, Word or Google Docs.** In the Markdown editor, formatted content you paste becomes Markdown: headings, bold and italic, links, lists (nested ones too) and tables. Pictures in a Word or Excel selection are left out. To paste plain text, use `Ctrl+Shift+V`. Pasting into a code block always gives plain text.
+
 **Page width.** The button next to *Markdown / Rich text* switches the page between **Readable** (about 72 characters per line, the default), **Wide** and **Full** (the whole pane). The command palette has the same three choices (*Page width: …*). It applies to Rich text and the preview, and Markloom remembers it.
 
 **HTML in your document.** Raw HTML (an `<img>`, a `<br>`, links, `<kbd>`, `<details>`) shows formatted in Rich text, the same as in the preview. A tag that only opens or closes a section, such as `<div align="center">` … `</div>`, appears as a small marker, and the blocks between them are aligned as it says. Click an HTML block (or select it and press Enter) to edit its source; Escape returns to the formatted view. Scripts and event handlers are never run.
@@ -101,6 +105,8 @@ If the document hasn't been saved yet, there is no folder to put the image in, s
 - Each open document has its own **tab**. New documents are numbered (*Untitled*, *Untitled 2*, *Untitled 3*…) so you can tell them apart. Unsaved changes are marked on the tab, and Markloom asks before closing anything unsaved.
 - **Save** with `Ctrl+S`, **Save as** with `Ctrl+Shift+S`.
 - The **sidebar** shows the open folder as a tree. Toggle it with `Ctrl+\`.
+- **New file** and **New folder**: use the buttons in the Files header, or right-click a folder (to create inside it) or a file (to create beside it). A name without an extension gets `.md`, and Markloom refuses a name that is already taken, so it never overwrites a file.
+- **Changed on disk**: if another program changes a file you have open, Markloom reloads it when you have no unsaved changes. If you do, it asks: **Reload from disk** (dropping your edits), **Keep my version**, or **Compare** to see the two side by side. If the file changed on disk since you opened it, saving asks before replacing it.
 - **Recent files** are listed in the command palette.
 - **Templates**: *New from template* starts a document from a ready-made layout: meeting notes, project brief, README, API documentation, changelog, technical specification, user guide, daily journal or blog post.
 
