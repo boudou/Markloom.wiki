@@ -57,3 +57,19 @@ In the browser, **New document** and **Close tab** use `Alt+N` and `Alt+W`, beca
 | Version history | `Ctrl+Shift+H` |
 | Show or hide sidebar | `Ctrl+\` |
 | Keyboard shortcuts | `Ctrl+/` |
+
+## Tables
+
+| Action | Shortcut |
+| --- | --- |
+| Next cell (in the last cell: a new row) | `Tab` |
+| Previous cell | `Shift+Tab` |
+
+The other table commands are in the toolbar's **Table** menu and in the command palette while the caret is in a table.
+
+## File tree
+
+| Action | Shortcut |
+| --- | --- |
+| Rename the selected file | `F2` |
+| Delete the selected file or folder | `Delete` |

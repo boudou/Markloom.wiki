@@ -27,7 +27,7 @@ Markloom follows [CommonMark](https://commonmark.org/) plus the GitHub extension
 | Math | `$x^2$`, `$$…$$` | ✅ KaTeX | ✅ typeset and editable | ✅ images in Word |
 | Front matter | `---` YAML block at the top | ✅ collapsed, lists its keys | ✅ read-only, saved byte for byte | ➖ left out |
 | Wikilinks | `[[Other note]]` | ❌ [#14](https://github.com/boudou/Markloom/issues/14) | ❌ | ❌ |
-| Emoji shortcodes | `:smile:` | ❌ [#12](https://github.com/boudou/Markloom/issues/12) | ❌ | ❌ |
+| Emoji shortcodes | `:smile:` | ➖ the Markdown editor inserts the emoji itself as you type; `:smile:` written out stays as text | ❌ [#286](https://github.com/boudou/Markloom/issues/286) | ➖ the emoji itself |
 
 **Raw HTML is sanitized.** Formatting tags work, but scripts, event handlers, `<style>`, `<form>` and `javascript:` links are removed, so opening a document from someone else can't run code. Tags Markloom doesn't recognise, such as `<path>` written as a placeholder, are shown as text instead of disappearing.
 

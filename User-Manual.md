@@ -42,6 +42,10 @@ Both editors share one toolbar for formatting (bold, italic, headings, lists, qu
 
 **Brackets and quotes.** Typing `(`, `[` or `{` adds its closer, and typing the closer steps over it. With text selected, the bracket goes around it. Backspace in an empty pair deletes both. Turn this off with **Close brackets as you type** in Settings. **Curly quotes as you type** (off by default) turns `"` and `'` into curly quotes as you type, except in code, math and link addresses; Backspace straight after one makes it straight again.
 
+**Tables.** With the caret in a table, the **Table** menu in the toolbar inserts a row above or below, a column left or right, deletes a row or column, and aligns a column left, center or right. The same commands are in the command palette while the caret is in a table. In the Markdown editor, `Tab` and `Shift+Tab` move between cells and line the columns up as you go, `Tab` in the last cell adds a row, and **Format table** tidies the whole table. In Rich text, `Tab` and `Shift+Tab` move between cells too.
+
+**Emoji.** In the Markdown editor, type `:` and the start of a name, such as `:tada` or `:smile`, and pick an emoji from the list with the arrow keys and Enter or Tab. Escape closes the list and keeps what you typed. The list doesn't appear in code, math or front matter. Turn it off with **Emoji shortcodes** in Settings.
+
 **Pasting from the web, Word or Google Docs.** In the Markdown editor, formatted content you paste becomes Markdown: headings, bold and italic, links, lists (nested ones too) and tables. Pictures in a Word or Excel selection are left out. To paste plain text, use `Ctrl+Shift+V`. Pasting into a code block always gives plain text.
 
 **Page width.** The button next to *Markdown / Rich text* switches the page between **Readable** (about 72 characters per line, the default), **Wide** and **Full** (the whole pane). The command palette has the same three choices (*Page width: …*). It applies to Rich text and the preview, and Markloom remembers it.
@@ -106,6 +110,7 @@ If the document hasn't been saved yet, there is no folder to put the image in, s
 - **Save** with `Ctrl+S`, **Save as** with `Ctrl+Shift+S`.
 - The **sidebar** shows the open folder as a tree. Toggle it with `Ctrl+\`.
 - **New file** and **New folder**: use the buttons in the Files header, or right-click a folder (to create inside it) or a file (to create beside it). A name without an extension gets `.md`, and Markloom refuses a name that is already taken, so it never overwrites a file.
+- **Rename**, **Delete** and **move**, in a folder opened with *Open folder*: right-click a file and choose **Rename…** (or select it and press `F2`); right-click a file or folder and choose **Delete…** (or press `Delete`), then confirm. Deleting is permanent: the file doesn't go to the recycle bin. To move a file, drag it onto a folder. Open tabs follow a renamed or moved file.
 - **Changed on disk**: if another program changes a file you have open, Markloom reloads it when you have no unsaved changes. If you do, it asks: **Reload from disk** (dropping your edits), **Keep my version**, or **Compare** to see the two side by side. If the file changed on disk since you opened it, saving asks before replacing it.
 - **Recent files** are listed in the command palette.
 - **Templates**: *New from template* starts a document from a ready-made layout: meeting notes, project brief, README, API documentation, changelog, technical specification, user guide, daily journal or blog post.
@@ -120,7 +125,7 @@ If the document hasn't been saved yet, there is no folder to put the image in, s
 - **Outline** (`Ctrl+Shift+L`) lists the headings of the document; click one to jump to it.
 - **Command palette** (`Ctrl+Shift+P`) lists every command and your recent files. Type to filter.
 - **Word count** is shown in the status bar, with reading time once a document passes about a page (200 words). Select some text to see its own word and character count there instead.
-- **Word goal**: click the word count to open *Document statistics*, enter a **Word goal for this document** and press *Set goal*. The status bar then shows your progress (for example *340 / 1,000 words*) and turns green when you reach it. Goals are remembered per document; for a new document, save it first so the goal stays with the file.
+- **Word goal**: click the word count to open *Document statistics*, enter a **Word goal for this document** and press *Set goal*. The status bar then shows your progress (for example *340 / 1,000 words*) and turns green when you reach it. Goals are remembered per document, and belong to the folder the document is in, so a folder with the same name elsewhere doesn't share them. For a new document, save it first so the goal stays with the file.
 
 ## Exporting
 
